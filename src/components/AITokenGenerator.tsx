@@ -259,7 +259,7 @@ export function AITokenGenerator({ imageUrl, onTokenCreated }: AITokenGeneratorP
                     }
                 </p>
                 <div className="flex gap-2">
-                    <Button size="sm" variant="outline" onClick={() => window.open(`https://sepolia.basescan.org/tx/${hash}`, '_blank')}>
+                    <Button size="sm" variant="outline" onClick={() => window.open(`https://donut.push.network/tx/${hash}`, '_blank')}>
                         View Transaction
                     </Button>
                 </div>
@@ -288,7 +288,7 @@ export function AITokenGenerator({ imageUrl, onTokenCreated }: AITokenGeneratorP
                     }}>
                         View Token
                     </Button>
-                    <Button size="sm" variant="outline" onClick={() => window.open(`https://sepolia.basescan.org/tx/${hash}`, '_blank')}>
+                    <Button size="sm" variant="outline" onClick={() => window.open(`https://donut.push.network/tx/${hash}`, '_blank')}>
                         View Transaction
                     </Button>
                 </div>

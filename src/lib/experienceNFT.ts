@@ -24,8 +24,11 @@ export const useExperienceNFT = () => {
     const contractAddresses = getContractAddresses();
 
     // Check if contract is deployed (not zero address)
-    const isContractDeployed = contractAddresses.experienceNFT &&
-        contractAddresses.experienceNFT !== '0x0000000000000000000000000000000000000000';
+    const isContractDeployed = !!(
+        contractAddresses.experienceNFT &&
+        contractAddresses.experienceNFT !== '0x0000000000000000000000000000000000000000' &&
+        contractAddresses.experienceNFT !== ''
+    );
 
     // Debug logging
     console.log('🔍 ExperienceNFT Debug:', {

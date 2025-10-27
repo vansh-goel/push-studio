@@ -2,13 +2,9 @@
 
 import { useState, useEffect } from 'react';
 import {
-    PushUniversalAccountButton,
-    usePushWalletContext,
-    usePushChainClient,
-    PushUI
+    PushUniversalAccountButton
 } from '@pushchain/ui-kit';
 import { motion } from 'framer-motion';
-import { User } from 'lucide-react';
 
 interface PushUniversalWalletProps {
     onConnect?: () => void;

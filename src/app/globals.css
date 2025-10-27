@@ -4,6 +4,27 @@
 /* Push UI Kit brutalist styling */
 @layer components {
 
+    /* Push UI Kit DOM prop fixes */
+    button[bgColor],
+    button[textColor],
+    button[borderRadius],
+    button[themeMode],
+    button[universalAccount],
+    button[isWalletMinimised],
+    button[isIframeLoading],
+    button[accountMenuVariant],
+    button[modalDefaults] {
+        /* Remove any problematic props from DOM */
+        background-color: #FDE68A !important;
+        color: #000000 !important;
+        border: 2px solid #000000 !important;
+        border-radius: 8px !important;
+        box-shadow: 4px 4px 0 #000000 !important;
+        font-weight: 900 !important;
+        text-transform: uppercase !important;
+        font-family: 'Inter', system-ui, sans-serif !important;
+    }
+
     /* Style Push Universal Wallet components - comprehensive selectors */
     [data-push-wallet-button],
     [data-push-wallet-button] button,

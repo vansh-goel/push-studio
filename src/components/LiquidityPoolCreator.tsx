@@ -58,7 +58,7 @@ export function LiquidityPoolCreator({ tokenAddress, onPoolCreated }: LiquidityP
                     <Button size="sm" onClick={() => onPoolCreated?.(simulatedTokenId)}>
                         View Position
                     </Button>
-                    <Button size="sm" variant="outline" onClick={() => window.open(`https://sepolia.basescan.org/tx/${hash}`, '_blank')}>
+                    <Button size="sm" variant="outline" onClick={() => window.open(`https://donut.push.network/tx/${hash}`, '_blank')}>
                         View Transaction
                     </Button>
                 </div>
